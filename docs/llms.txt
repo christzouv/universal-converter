@@ -6,7 +6,7 @@ Universal Converter is a free-to-use desktop and mobile app by Christos Tzouvara
 
 ## What it does
 - Documents & PDF: Convert between PDF, Word, ODT, RTF, TXT, Markdown, HTML, EPUB, PowerPoint and Excel. Turn pages into images and combine several files into one PDF. Fonts, sizes and colours are kept. Make PDFs smaller, to the size you choose. Scans and filled-in forms become editable text and tables, laid out like the page. Tables, also without lines like on bank statements, come into Word as real tables, and old Word (.doc) and PowerPoint (.ppt) files open.
-- Images: Convert between JPG, PNG, WEBP, TIFF, BMP, GIF and ICO. Resize by pixels, percent or file size, combine pictures into a PDF or Word file, and read the text in pictures (OCR). PDFs can be added too: every page becomes a picture.
+- Images: Convert between JPG, PNG, WEBP, AVIF, TIFF, BMP, GIF and ICO. Resize by pixels, percent or file size, combine pictures into a PDF or Word file, and read the text in pictures (OCR). PDFs can be added too: every page becomes a picture. HEIC photos from iPhones and other phones open too (Windows, Mac and Android).
 - Video: Convert videos between MP4, MKV, WebM, MOV and AVI, and compress them, with AV1, H.265, H.264 or VP9. Trim, crop, rotate and resize, make GIFs, save frames as pictures, or keep just the sound as MP3, M4A, AAC, FLAC, WAV, AIFF, OGG, AC-3, MP2, WavPack, MKA, CAF or Opus. With several videos, each one can have its own settings. On Android: MP4, MKV, WebM, MOV or GIF, or the sound as MP3, M4A, AAC, OGG, Opus, FLAC, WAV, AIFF or MKA; trim, crop, rotate, resize and save frames.
 - Excel: Pull tables out of PDFs, scans and photos into Excel or CSV: bank statements, invoices, price lists. Reads Greek, English, Spanish and more than 30 other languages.
 - Sign: Sign PDFs and fill in forms. Type your name in a handwriting style, draw your signature or use a photo of it. Each PDF opens with the signature lines the app found marked: click or tap them, or wherever the signature, initials, date, text or ticks go. Sign many files at once; the originals stay untouched.
@@ -16,7 +16,7 @@ Universal Converter is a free-to-use desktop and mobile app by Christos Tzouvara
 - Tells you about new versions; on Windows, Mac and Linux it can install them for you, digitally verified.
 - Light and dark look, to match your device.
 
-Interface languages (34 languages): English, Greek, Spanish, Italian, German, French, Portuguese (Portugal and Brazil), Polish, Russian, Arabic, Hebrew, Chinese, Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino and Swahili.
+Interface languages (50 languages): English, Greek, Spanish, Italian, German, French, Portuguese (Portugal and Brazil), Polish, Russian, Arabic, Hebrew, Chinese (Simplified and Traditional), Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai and Urdu.
 
 ## Download
 - [Website with downloads for Windows, Mac, Linux and Android](https://getuniversalconverter.com/)
@@ -86,3 +86,19 @@ Interface languages (34 languages): English, Greek, Spanish, Italian, German, Fr
 - Bahasa Melayu: https://getuniversalconverter.com/ms/
 - Filipino: https://getuniversalconverter.com/fil/
 - Kiswahili: https://getuniversalconverter.com/sw/
+- 繁體中文: https://getuniversalconverter.com/zh-TW/
+- Magyar: https://getuniversalconverter.com/hu/
+- Suomi: https://getuniversalconverter.com/fi/
+- Slovenčina: https://getuniversalconverter.com/sk/
+- Slovenščina: https://getuniversalconverter.com/sl/
+- Català: https://getuniversalconverter.com/ca/
+- Hrvatski: https://getuniversalconverter.com/hr/
+- Eesti: https://getuniversalconverter.com/et/
+- Lietuvių: https://getuniversalconverter.com/lt/
+- فارسی: https://getuniversalconverter.com/fa/
+- ไทย: https://getuniversalconverter.com/th/
+- اردو: https://getuniversalconverter.com/ur/
+- Српски: https://getuniversalconverter.com/sr/
+- मराठी: https://getuniversalconverter.com/mr/
+- Македонски: https://getuniversalconverter.com/mk/
+- Latviešu: https://getuniversalconverter.com/lv/
