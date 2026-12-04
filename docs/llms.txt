@@ -32,6 +32,7 @@ Interface languages (50 languages): English, Greek, Spanish, Italian, German, Fr
 - [Convert PDF pages to JPG images](https://getuniversalconverter.com/pdf-to-jpg.html): Save every page of a PDF as a JPG or PNG picture, for slides, websites and messages, free and offline.
 - [Turn a scanned document into an editable Word file](https://getuniversalconverter.com/scan-to-word.html): Convert scanned pages, photos of documents and image-only PDFs into editable Word files with text recognition (OCR), offline.
 - [Convert pictures between JPG, PNG, WEBP and more](https://getuniversalconverter.com/webp-to-jpg.html): Turn WEBP pictures from the web into JPG or PNG, or the other way round, for free and offline.
+- [Convert HEIC photos to JPG](https://getuniversalconverter.com/heic-to-jpg.html): Turn HEIC photos from an iPhone or another phone into JPG or PNG, for free and offline.
 - [Resize pictures or shrink them to a file size](https://getuniversalconverter.com/resize-image.html): Make photos smaller by pixels, by percent or to a target file size, such as under 1 MB for a form.
 - [Resize a photo or signature to 20 KB, 50 KB or exact pixels](https://getuniversalconverter.com/resize-photo-to-20kb.html): Make a passport photo or a scanned signature fit an application form's pixel size and KB limit, offline and free.
 - [Combine photos into one PDF](https://getuniversalconverter.com/images-to-pdf.html): Put JPG, PNG and other pictures into a single PDF, in the order you choose, offline and for free.
