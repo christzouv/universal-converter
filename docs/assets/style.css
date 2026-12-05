@@ -215,5 +215,20 @@ header.top nav{display:flex;gap:24px;margin-left:auto}.brand{margin-right:0!impo
  .hero{padding:40px 0}.pop{left:0;transform:none!important;width:100%}.pop:before{left:30px}}
 .more{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 @media(max-width:860px){header.top nav{display:none}.hero,.hero-side,.task-hero{grid-template-columns:minmax(0,1fr)}}
-.hero>div,.how>div{min-width:0}h1,h2{overflow-wrap:anywhere}
+.hero>div,.how>div{min-width:0}h1,h2{overflow-wrap:break-word}
+/* 2026-12-05 (Macedonian broke the header): the header stays ONE row in every language and width - its items never
+   wrap; menu links that don't fit go to a clipped second row (hidden, like the phone layout that hides the whole menu).
+   Long words in headings are never cut: site.js makes the heading smaller until its longest word fits.
+   Checked by Tools/check_site_layout.py. */
+.brand,header.top nav a,.nav-support,.nav-dl,.lang{white-space:nowrap;flex-shrink:0}
+header.top nav{flex:1 1 auto;min-width:0;flex-wrap:wrap;justify-content:flex-end;column-gap:22px;height:24px;line-height:24px;overflow:hidden}
+header.top nav a.clipped{visibility:hidden}
+:lang(ko){word-break:keep-all}  /* Korean: lines break between words, not inside them (Korean web practice) */
 details p{color:var(--mute);font-size:14px}
+/* 2026-12-05: Ko-fi card opens Ko-fi's panel in place, only on click (site.js); Stripe is a plain link card */
+.pay-card.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset,0 24px 60px -30px #f28b74}
+.sp-note{color:var(--mute);font-size:13px;margin:4px 0 0}
+.pay-embed{max-width:720px;margin:18px auto 10px;padding:10px;border-radius:22px;background:#f9f9f9;border:1px solid var(--line);box-shadow:0 30px 80px -40px #f28b74;overflow:hidden;animation:pay-in .35s ease}
+.pay-embed iframe{display:block;width:100%;height:712px;border:0;border-radius:14px;background:#f9f9f9}
+@keyframes pay-in{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){.pay-embed{animation:none}}
