@@ -22,6 +22,7 @@ Interface languages (50 languages): English, Greek, Spanish, Italian, German, Fr
 ## Download
 - [Website with downloads for Windows, Mac, Linux and Android](https://getuniversalconverter.com/)
 - [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J)
+- [Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter)
 - [All releases on GitHub](https://github.com/christzouv/universal-converter/releases)
 
 ## How-to pages

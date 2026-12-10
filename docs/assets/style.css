@@ -232,3 +232,4 @@ details p{color:var(--mute);font-size:14px}
 .pay-embed iframe{display:block;width:100%;height:712px;border:0;border-radius:14px;background:#f9f9f9}
 @keyframes pay-in{from{opacity:0;transform:translateY(10px)}}
 @media (prefers-reduced-motion:reduce){.pay-embed{animation:none}}
+.stores{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.stores a{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:10px;padding:7px 13px;font-size:14px;font-weight:600;color:var(--ink)}.stores a:hover{border-color:var(--acc)}.stores svg{width:17px;height:17px}.end .stores{justify-content:center}
