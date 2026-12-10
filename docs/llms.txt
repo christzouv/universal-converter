@@ -16,6 +16,7 @@ Universal Converter is a free-to-use desktop and mobile app by Christos Tzouvara
 - Tells you about new versions; on Windows, Mac and Linux it can install them for you, digitally verified.
 - Light and dark look, to match your device.
 - Right-click files to convert them: Convert with Universal Converter on Windows, Open With on Mac and Linux.
+- Pause a long conversion and continue it later.
 
 Interface languages (50 languages): English, Greek, Spanish, Italian, German, French, Portuguese (Portugal and Brazil), Polish, Russian, Arabic, Hebrew, Chinese (Simplified and Traditional), Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai and Urdu.
 
