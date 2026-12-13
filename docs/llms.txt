@@ -17,6 +17,10 @@ Universal Converter is a free-to-use desktop and mobile app by Christos Tzouvara
 - Light and dark look, to match your device.
 - Right-click files to convert them: Convert with Universal Converter on Windows, Open With on Mac and Linux.
 - Pause a long conversion and continue it later.
+- Remove background: the subject of a picture stays, the rest becomes see-through or white.
+- Saved options: save a file's options under a name and use them again for other files.
+- Turn pictures into one video or moving GIF, each shown for the seconds you choose.
+- Watch a folder: new files put in it are converted by themselves while the app is open (Windows, Mac and Linux).
 
 Interface languages (50 languages): English, Greek, Spanish, Italian, German, French, Portuguese (Portugal and Brazil), Polish, Russian, Arabic, Hebrew, Chinese (Simplified and Traditional), Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai and Urdu.
 
@@ -42,6 +46,7 @@ Interface languages (50 languages): English, Greek, Spanish, Italian, German, Fr
 - [Make a scanned PDF searchable](https://getuniversalconverter.com/searchable-pdf.html): Add invisible text to scanned PDFs and pictures so you can search and copy the words, for free and offline.
 - [Convert pictures between JPG, PNG, WEBP and more](https://getuniversalconverter.com/webp-to-jpg.html): Turn WEBP pictures from the web into JPG or PNG, or the other way round, for free and offline.
 - [Convert HEIC photos to JPG](https://getuniversalconverter.com/heic-to-jpg.html): Turn HEIC photos from an iPhone or another phone into JPG or PNG, for free and offline.
+- [Remove the background from a picture](https://getuniversalconverter.com/remove-background.html): Cut out the subject of a photo on your own device, for free: the rest becomes see-through or white. Nothing is uploaded, and many pictures go at once.
 - [Resize pictures or shrink them to a file size](https://getuniversalconverter.com/resize-image.html): Make photos smaller by pixels, by percent or to a target file size, such as under 1 MB for a form.
 - [Resize a photo or signature to 20 KB, 50 KB or exact pixels](https://getuniversalconverter.com/resize-photo-to-20kb.html): Make a passport photo or a scanned signature fit an application form's pixel size and KB limit, offline and free.
 - [Combine photos into one PDF](https://getuniversalconverter.com/images-to-pdf.html): Put JPG, PNG and other pictures into a single PDF, in the order you choose, offline and for free.
