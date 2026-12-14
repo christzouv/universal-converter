@@ -1,0 +1,12 @@
+{
+ "fixed": [
+  {
+   "version": "4.8",
+   "issue": 28,
+   "platforms": [
+    "android"
+   ],
+   "sign": "unexpected keyword argument 'extLst'"
+  }
+ ]
+}
