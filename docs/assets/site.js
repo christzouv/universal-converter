@@ -57,11 +57,10 @@
     box.insertBefore(mine, box.firstChild);
   }
   if (box) {
-    var virus = {"dl-windows": "virus-scan", "dl-mac": "virus-mac", "dl-android": "virus-android", "dl-linux": "virus-linux"};
+    var virus = {"dl-windows": "virus-scan", "dl-mac": "virus-mac", "dl-linux": "virus-linux"};  // (4.9: Android = Google Play only)
     var wanted = [
       ["dl-windows", function (a) { return /Setup.*\.exe$/i.test(a.name); }, function (r) { return !r.prerelease; }],
       ["dl-mac", function (a) { return /mac-arm64\.dmg$/i.test(a.name); }, function () { return true; }],
-      ["dl-android", function (a) { return /\.apk$/i.test(a.name); }, function () { return true; }],
       ["dl-linux", function (a) { return /x86_64\.AppImage$/i.test(a.name); }, function () { return true; }]
     ];
     fetch("https://api.github.com/repos/christzouv/universal-converter/releases?per_page=30")

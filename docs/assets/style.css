@@ -74,7 +74,7 @@ footer .wrap{justify-content:space-between}footer .links{display:flex;gap:20px;f
 .starting a{color:var(--acc);text-decoration:underline}
 /* task page + support page */
 .crumb{color:var(--mute);font-size:14px;padding-top:40px}.crumb a:hover{color:var(--ink)}
-.task-hero{grid-template-columns:1fr 1fr;padding-top:30px}
+.task-hero{grid-template-columns:1fr 1fr;padding-top:30px}.task-hero.solo{grid-template-columns:1fr;max-width:820px}
 .prose{max-width:760px}.prose h2{font-size:30px;margin:50px 0 12px}.prose p,.prose li{color:var(--mute)}
 .pay{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:640px;margin:30px auto}
 .pay a{display:block;text-align:center;padding:22px;border-radius:16px;font-weight:800;font-size:22px;border:1px solid var(--line);background:var(--bg2)}

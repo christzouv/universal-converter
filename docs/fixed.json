@@ -7,6 +7,14 @@
     "android"
    ],
    "sign": "unexpected keyword argument 'extLst'"
+  },
+  {
+   "version": "4.9",
+   "issue": 29,
+   "platforms": [
+    "android"
+   ],
+   "sign": "flowable given negative availWidth"
   }
  ]
 }

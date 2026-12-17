@@ -1,0 +1,4 @@
+Contact: mailto:universal.converter@outlook.com
+Expires: 2027-12-17T00:00:00Z
+Preferred-Languages: en, el
+Canonical: https://getuniversalconverter.com/.well-known/security.txt

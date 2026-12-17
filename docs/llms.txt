@@ -21,6 +21,10 @@ Universal Converter is a free-to-use desktop and mobile app by Christos Tzouvara
 - Saved options: save a file's options under a name and use them again for other files.
 - Turn pictures into one video or moving GIF, each shown for the seconds you choose.
 - Watch a folder: new files put in it are converted by themselves while the app is open (Windows, Mac and Linux).
+- Video subtitles: add a subtitle file to a video or burn the subtitles into the picture, and keep only the subtitle languages you want (Windows, Mac and Linux).
+- Target size for videos: choose how big the file should be, and the video is made to fit it.
+- Document scanner on Android: the camera finds the page, straightens it and cleans it up; made into a PDF, a scan stays exactly as it was and its text is searchable.
+- Videos convert at a lower priority and leave room for your other programs, so your device stays smooth while they work.
 
 Interface languages (50 languages): English, Greek, Spanish, Italian, German, French, Portuguese (Portugal and Brazil), Polish, Russian, Arabic, Hebrew, Chinese (Simplified and Traditional), Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai and Urdu.
 
@@ -38,6 +42,7 @@ Interface languages (50 languages): English, Greek, Spanish, Italian, German, Fr
 - [Compress a PDF to 100 KB, 200 KB or any size for online forms](https://getuniversalconverter.com/compress-pdf-to-100kb.html): Shrink scanned documents and certificates to the size an application or exam form accepts, offline and free.
 - [Convert PDF pages to JPG images](https://getuniversalconverter.com/pdf-to-jpg.html): Save every page of a PDF as a JPG or PNG picture, for slides, websites and messages, free and offline.
 - [Turn a scanned document into an editable Word file](https://getuniversalconverter.com/scan-to-word.html): Convert scanned pages, photos of documents and image-only PDFs into editable Word files with text recognition (OCR), offline.
+- [Scan a document to PDF on your phone](https://getuniversalconverter.com/scan-to-pdf.html): Scan paper documents with your phone's camera into a searchable PDF, for free and offline.
 - [Split a PDF into separate files](https://getuniversalconverter.com/split-pdf.html): Split a PDF into one file per page or into parts by page range, for free and offline.
 - [Rotate PDF pages](https://getuniversalconverter.com/rotate-pdf.html): Turn the pages of a PDF 90° or 180° and save it, for free and offline.
 - [Delete or reorder PDF pages](https://getuniversalconverter.com/delete-pdf-pages.html): Keep only the pages you need from a PDF, in the order you want, for free and offline.
