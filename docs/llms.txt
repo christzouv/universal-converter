@@ -49,6 +49,18 @@ Interface languages (50 languages): English, Greek, Spanish, Italian, German, Fr
 - [Password-protect a PDF](https://getuniversalconverter.com/protect-pdf.html): Add a password to a PDF so only people who know it can open it, with strong AES-256 encryption.
 - [Remove the password from a PDF](https://getuniversalconverter.com/unlock-pdf.html): Save a copy of a password-protected PDF that opens without the password, for free and offline.
 - [Make a scanned PDF searchable](https://getuniversalconverter.com/searchable-pdf.html): Add invisible text to scanned PDFs and pictures so you can search and copy the words, for free and offline.
+- [Convert PowerPoint to PDF](https://getuniversalconverter.com/powerpoint-to-pdf.html): Turn PPTX and PPT presentations into PDF, for free and offline.
+- [Convert Excel to PDF](https://getuniversalconverter.com/excel-to-pdf.html): Turn Excel spreadsheets into PDF to share or print them, offline and free.
+- [Convert PNG to JPG](https://getuniversalconverter.com/png-to-jpg.html): Change PNG pictures into smaller JPG files, offline and for free.
+- [Convert AVIF to JPG](https://getuniversalconverter.com/avif-to-jpg.html): Open AVIF pictures and save them as JPG or PNG, for free and offline.
+- [Remove the location from photos](https://getuniversalconverter.com/remove-photo-location.html): Share photos without showing where they were taken: remove the location, offline and free.
+- [Make a video or GIF from pictures](https://getuniversalconverter.com/images-to-video.html): Turn photos into a slideshow video or a moving GIF, each shown for the seconds you choose.
+- [Cut or trim a video](https://getuniversalconverter.com/trim-video.html): Keep only the part of a video you want: set the start and end, offline and for free.
+- [Rotate a video](https://getuniversalconverter.com/rotate-video.html): Turn a sideways or upside-down video the right way up, for free and offline.
+- [Crop a video](https://getuniversalconverter.com/crop-video.html): Cut away black bars or the edges of a video, offline and for free.
+- [Compress a video to 10 MB, 25 MB or any size](https://getuniversalconverter.com/compress-video-to-size.html): Make a video fit the size limit of an email, a form or a website, offline and free.
+- [Add subtitles to a video](https://getuniversalconverter.com/add-subtitles-to-video.html): Put an SRT, ASS or VTT subtitle file into a video, or burn the subtitles into the picture, for free.
+- [Convert WAV, M4A, FLAC and other sound files to MP3](https://getuniversalconverter.com/audio-to-mp3.html): Change sound files into MP3 or another sound format, for free and offline.
 - [Convert pictures between JPG, PNG, WEBP and more](https://getuniversalconverter.com/webp-to-jpg.html): Turn WEBP pictures from the web into JPG or PNG, or the other way round, for free and offline.
 - [Convert HEIC photos to JPG](https://getuniversalconverter.com/heic-to-jpg.html): Turn HEIC photos from an iPhone or another phone into JPG or PNG, for free and offline.
 - [Remove the background from a picture](https://getuniversalconverter.com/remove-background.html): Cut out the subject of a photo on your own device, for free: the rest becomes see-through or white. Nothing is uploaded, and many pictures go at once.
