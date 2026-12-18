@@ -214,7 +214,7 @@ header.top nav{display:flex;gap:24px;margin-left:auto}.brand{margin-right:0!impo
 @media(max-width:700px){header.top .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;gap:10px}
  .lang{max-width:130px}.stats{grid-template-columns:1fr}.stats .stat{border-right:0!important;border-bottom:1px solid var(--line)}
  .hero{padding:40px 0}.pop{left:0;transform:none!important;width:100%}.pop:before{left:30px}}
-.more{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.more{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}  /* (240: a long Tamil word fits beside the icon) */
 @media(max-width:860px){header.top nav{display:none}.hero,.hero-side,.task-hero{grid-template-columns:minmax(0,1fr)}}
 .hero>div,.how>div{min-width:0}h1,h2{overflow-wrap:break-word}
 /* 2026-12-05 (Macedonian broke the header): the header stays ONE row in every language and width - its items never
@@ -224,6 +224,15 @@ header.top nav{display:flex;gap:24px;margin-left:auto}.brand{margin-right:0!impo
 .brand,header.top nav a,.nav-support,.nav-dl,.lang{white-space:nowrap;flex-shrink:0}
 header.top nav{flex:1 1 auto;min-width:0;flex-wrap:wrap;justify-content:flex-end;column-gap:22px;height:24px;line-height:24px;overflow:hidden}
 header.top nav a.clipped{visibility:hidden}
+/* 2026-12-18 'Support Universal Converter' (not just 'Support', which reads like a help contact): the full words where the
+   header has room (wide screens; phones, where the header wraps), only the heart in between (its title says it) */
+.nav-support .ns-text{color:inherit}
+@media(min-width:701px) and (max-width:1100px){.nav-support .ns-text{display:none}}
+@media(max-width:700px){.nav-support{white-space:normal;flex-shrink:1;text-align:center}
+ .btn-ghost{white-space:normal;max-width:100%;justify-content:center;text-align:center}.support{grid-template-columns:minmax(0,1fr)}}
+/* 2026-12-18 (Tamil stuck out sideways at 701-960 px): the stats go two by two up to 960 px, and the languages pop-up is
+   as wide as its box there (as on phones) instead of centred on it */
+@media(min-width:701px) and (max-width:960px){.stats{grid-template-columns:1fr 1fr}.pop{left:0;transform:none!important;width:100%}.pop:before{left:30px}}
 :lang(ko){word-break:keep-all}  /* Korean: lines break between words, not inside them (Korean web practice) */
 details p{color:var(--mute);font-size:14px}
 /* 2026-12-05: Ko-fi card opens Ko-fi's panel in place, only on click (site.js); Stripe is a plain link card */
