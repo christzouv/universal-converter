@@ -242,4 +242,30 @@ details p{color:var(--mute);font-size:14px}
 .pay-embed iframe{display:block;width:100%;height:712px;border:0;border-radius:14px;background:#f9f9f9}
 @keyframes pay-in{from{opacity:0;transform:translateY(10px)}}
 @media (prefers-reduced-motion:reduce){.pay-embed{animation:none}}
+/* 2026-12-20 phones (owner: the wrapped bar - languages, Support, Download - ate a fifth of the screen and stayed there):
+   ONE slim row - logo, Download, a menu button; the menu opens the page links, Support and the language list below it,
+   and the bar slides away while scrolling down and comes back on the way up (site.js). Only with JavaScript (html.js,
+   set in <head>): without it the old wrapped bar stays usable. */
+.menu-btn{display:none}
+@media(max-width:700px){
+ header.top{transition:transform .25s ease}
+ header.top.away{transform:translateY(-100%)}
+ .js header.top .wrap{flex-wrap:wrap;height:auto;min-height:56px;padding:8px 16px;column-gap:10px;row-gap:0}
+ .js .brand{order:1;flex:1 1 0;min-width:0;font-size:15px;line-height:1.15;white-space:normal;gap:9px}
+ .js .brand img{width:28px;height:28px;flex-shrink:0}
+ .js .nav-dl{order:2;padding:9px 14px;font-size:14px;line-height:1.2}
+ .js .menu-btn{order:3;display:grid;place-items:center;width:40px;height:40px;padding:0;flex-shrink:0;cursor:pointer;
+  border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink)}
+ .menu-btn svg{width:20px;height:20px}.menu-btn .x,.menu-btn[aria-expanded=true] .bars{display:none}
+ .menu-btn[aria-expanded=true] .x{display:inline}
+ .js header.top nav,.js header.top .lang,.js header.top .nav-support{display:none;order:4;flex:1 1 100%}
+ .js header.top .nav-support{order:5}.js header.top .lang{order:6}
+ .js header.top.open nav{display:flex;flex-direction:column;gap:0;height:auto;overflow:visible;margin:6px 0 0;line-height:1.4}
+ .js header.top.open nav a{padding:13px 2px;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink);white-space:normal;visibility:visible}
+ .js header.top.open .nav-support{display:flex;justify-content:center;align-items:center;gap:8px;margin:14px 0 0;padding:12px;
+  font-size:16px;border-color:var(--acc);white-space:normal}
+ .js header.top.open .nav-support svg{width:17px;height:17px;flex-shrink:0}
+ .js header.top.open .lang{display:block;margin:10px 0 14px;padding:11px 12px;font-size:16px;color:var(--ink);max-width:none}
+}
+@media(max-width:700px) and (prefers-reduced-motion:reduce){header.top{transition:none}}
 .stores{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.stores a{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:10px;padding:7px 13px;font-size:14px;font-weight:600;color:var(--ink)}.stores a:hover{border-color:var(--acc)}.stores svg{width:17px;height:17px}.end .stores{justify-content:center}

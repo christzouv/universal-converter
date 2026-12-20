@@ -45,6 +45,29 @@
   var timer; addEventListener("resize", function () { clearTimeout(timer); timer = setTimeout(fit, 100); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 })();
+// 6. phones (2026-12-20): the menu button opens the page links, Support and the language list (closes on a link, a tap
+//    outside or Escape); the bar slides away while scrolling down and comes back on the way up (never while open).
+(function () {
+  var head = document.querySelector("header.top"), btn = head && head.querySelector(".menu-btn");
+  if (!btn) return;
+  function setOpen(on) {
+    head.classList.toggle("open", on); btn.setAttribute("aria-expanded", on ? "true" : "false");
+    if (on) head.classList.remove("away");
+  }
+  btn.addEventListener("click", function () { setOpen(!head.classList.contains("open")); });
+  head.querySelectorAll("nav a, .nav-support").forEach(function (a) { a.addEventListener("click", function () { setOpen(false); }); });
+  document.addEventListener("click", function (ev) { if (!head.contains(ev.target)) setOpen(false); });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && head.classList.contains("open")) { setOpen(false); btn.focus(); }
+  });
+  var last = scrollY;
+  addEventListener("scroll", function () {
+    var y = scrollY, d = y - last;
+    if (Math.abs(d) < 8 && y > 0) return;
+    head.classList.toggle("away", d > 0 && y > head.offsetHeight && innerWidth <= 700 && !head.classList.contains("open"));
+    last = y;
+  }, {passive: true});
+})();
 (function () {
   var u = navigator.userAgent;
   var os = /Android/i.test(u) ? "android" : /iPhone|iPad/i.test(u) ? null : /Mac/i.test(u) ? "mac" : /Linux|X11|CrOS/i.test(u) ? "linux" : "win";
