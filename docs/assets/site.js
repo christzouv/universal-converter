@@ -86,7 +86,7 @@
       ["dl-mac", function (a) { return /mac-arm64\.dmg$/i.test(a.name); }, function () { return true; }],
       ["dl-linux", function (a) { return /x86_64\.AppImage$/i.test(a.name); }, function () { return true; }]
     ];
-    fetch("https://api.github.com/repos/christzouv/universal-converter/releases?per_page=30")
+    fetch("/releases.json")  // written by build_site.py (GitHub's API allows 60 requests an hour per connection)
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(function (releases) {
         wanted.forEach(function (w) {
