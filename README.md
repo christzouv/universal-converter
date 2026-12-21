@@ -5,25 +5,25 @@ your files never leave your device. A free-to-use software tool for Windows, Mac
 
 **Website:** https://getuniversalconverter.com/
 
-## Download the newest version (4.9)
+## Download the newest version (5.0)
 
 | Platform | Download | Older versions |
 |---|---|---|
-| **Windows** 10 and 11 (64-bit) | [Universal-Converter-Setup-4.9.exe](https://github.com/christzouv/universal-converter/releases/download/v4.9/Universal-Converter-Setup-4.9.exe) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J) | [Windows releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Windows%22&expanded=true) |
-| **Mac** (Apple silicon: M1 or newer, macOS 12 or later) | [Universal-Converter-4.9-mac-arm64.dmg](https://github.com/christzouv/universal-converter/releases/download/mac-v4.9/Universal-Converter-4.9-mac-arm64.dmg) | [Mac releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Mac%22&expanded=true) |
-| **Linux** (64-bit, AppImage) | [Universal-Converter-4.9-x86_64.AppImage](https://github.com/christzouv/universal-converter/releases/download/linux-v4.9/Universal-Converter-4.9-x86_64.AppImage) | [Linux releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Linux%22&expanded=true) |
+| **Windows** 10 and 11 (64-bit) | [Universal-Converter-Setup-5.0.exe](https://github.com/christzouv/universal-converter/releases/download/v5.0/Universal-Converter-Setup-5.0.exe) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J) | [Windows releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Windows%22&expanded=true) |
+| **Mac** (Apple silicon: M1 or newer, macOS 12 or later) | [Universal-Converter-5.0-mac-arm64.dmg](https://github.com/christzouv/universal-converter/releases/download/mac-v5.0/Universal-Converter-5.0-mac-arm64.dmg) | [Mac releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Mac%22&expanded=true) |
+| **Linux** (64-bit, AppImage) | [Universal-Converter-5.0-x86_64.AppImage](https://github.com/christzouv/universal-converter/releases/download/linux-v5.0/Universal-Converter-5.0-x86_64.AppImage) | [Linux releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Linux%22&expanded=true) |
 | **Android** 10 or newer | [Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter) | [Android releases up to 4.8](https://github.com/christzouv/universal-converter/releases?q=%22for+Android%22&expanded=true) |
 
 The website links a virus scan of every download.
 
-**Windows:** run `Universal-Converter-Setup-4.9.exe`. The installer isn't code-signed yet, so Windows may show a SmartScreen
+**Windows:** run `Universal-Converter-Setup-5.0.exe`. The installer isn't code-signed yet, so Windows may show a SmartScreen
 warning: choose "More info", then "Run anyway". The Microsoft Store version installs without the warning and updates through the Store.
 If Windows' Smart App Control blocks the app or its video part, use the Microsoft Store version: Windows trusts it.
 
 **Mac:** open the `.dmg` and drag Universal Converter into Applications. The app isn't signed by Apple, so the first time
 macOS blocks it: open System Settings > Privacy & Security and click "Open Anyway".
 
-**Linux:** allow the AppImage to run as a program (Properties > Permissions, or `chmod +x Universal-Converter-4.9-x86_64.AppImage`)
+**Linux:** allow the AppImage to run as a program (Properties > Permissions, or `chmod +x Universal-Converter-5.0-x86_64.AppImage`)
 and open it. Nothing to install; updates replace the file where it is.
 
 **Android:** install it from [Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter), which keeps it up to date. All 50 languages are built in.
