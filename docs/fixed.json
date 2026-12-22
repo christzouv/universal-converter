@@ -39,6 +39,14 @@
     "android"
    ],
    "sign": "from .psd: This file seems to be damaged"
+  },
+  {
+   "version": "5.1",
+   "issue": 40,
+   "platforms": [
+    "android"
+   ],
+   "sign": "is already a .epub file"
   }
  ]
 }
