@@ -11,6 +11,7 @@ Universal Converter is a free-to-use desktop and mobile app by Christos Tzouvara
 - Excel: Pull tables out of PDFs, scans and photos into Excel or CSV: bank statements, invoices, price lists. Reads Greek, English, Spanish and more than 30 other languages.
 - Sign: Sign PDFs and fill in forms. Type your name in a handwriting style, draw your signature or use a photo of it. Each PDF opens with the signature lines the app found marked: click or tap them, or wherever the signature, initials, date, text or ticks go. Sign many files at once; the originals stay untouched.
 - Remove background: the subject of a picture stays, the rest becomes see-through or white.
+- Raw photos from cameras (CR2, NEF, ARW, DNG and more) convert to JPG, PNG, PDF, Word, Excel or a video, with the same options as any other picture.
 - Document scanner on Android: the camera finds the page, straightens it and cleans it up; made into a PDF, a scan stays exactly as it was and its text is searchable.
 - Target size for videos: choose how big the file should be, and the video is made to fit it.
 - Drag in whole folders: every file is converted in one go.
