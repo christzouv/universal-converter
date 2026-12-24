@@ -47,6 +47,17 @@
     "android"
    ],
    "sign": "is already a .epub file"
+  },
+  {
+   "version": "5.2",
+   "issue": 41,
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android"
+   ],
+   "sign": "LayoutError: Flowable <Table"
   }
  ]
 }
