@@ -58,6 +58,22 @@
     "android"
    ],
    "sign": "LayoutError: Flowable <Table"
+  },
+  {
+   "version": "5.3",
+   "issue": 42,
+   "platforms": [
+    "android"
+   ],
+   "sign": "from .mht"
+  },
+  {
+   "version": "5.3",
+   "issue": 43,
+   "platforms": [
+    "android"
+   ],
+   "sign": "ValueError: Can't open ."
   }
  ]
 }

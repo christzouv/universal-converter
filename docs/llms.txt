@@ -56,6 +56,7 @@ Interface languages (50 languages): English, Greek, Spanish, Italian, German, Fr
 - [Redact a PDF: hide names, numbers and other personal details](https://getuniversalconverter.com/redact-pdf.html): Black out personal details in a PDF before you share it: what is under the boxes is removed for good. Free and offline.
 - [Convert PSD to JPG or PNG](https://getuniversalconverter.com/psd-to-jpg.html): Open layered PSD files and save them as JPG, PNG, WEBP or PDF, for free and offline.
 - [Convert raw photos to JPG](https://getuniversalconverter.com/raw-to-jpg.html): Turn raw photos from a camera (CR2, CR3, NEF, ARW, RAF, ORF, RW2, DNG) into JPG or PNG, for free and offline.
+- [Convert MHT to PDF](https://getuniversalconverter.com/mht-to-pdf.html): Turn web pages saved as MHT or MHTML into PDF, Word or EPUB, for free and offline.
 - [Convert PowerPoint to PDF](https://getuniversalconverter.com/powerpoint-to-pdf.html): Turn PPTX and PPT presentations into PDF, for free and offline.
 - [Convert Excel to PDF](https://getuniversalconverter.com/excel-to-pdf.html): Turn Excel spreadsheets into PDF to share or print them, offline and free.
 - [Convert PNG to JPG](https://getuniversalconverter.com/png-to-jpg.html): Change PNG pictures into smaller JPG files, offline and for free.
