@@ -1,32 +1,32 @@
 # Universal Converter
 
 Convert images, documents, videos and audio, build and sign PDFs, fill in forms and pull tables into Excel - all offline,
-your files never leave your device. A free-to-use software tool for Windows, Mac, Linux and Android, in 50 languages.
+your files never leave your device. A free-to-use software tool for Windows, Mac, Linux and Android, in 55 languages.
 
 **Website:** https://getuniversalconverter.com/
 
-## Download the newest version (5.3)
+## Download the newest version (5.4)
 
 | Platform | Download | Older versions |
 |---|---|---|
-| **Windows** 10 and 11 (64-bit) | [Universal-Converter-Setup-5.3.exe](https://github.com/christzouv/universal-converter/releases/download/v5.3/Universal-Converter-Setup-5.3.exe) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J) | [Windows releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Windows%22&expanded=true) |
-| **Mac** (Apple silicon: M1 or newer, macOS 12 or later) | [Universal-Converter-5.3-mac-arm64.dmg](https://github.com/christzouv/universal-converter/releases/download/mac-v5.3/Universal-Converter-5.3-mac-arm64.dmg) | [Mac releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Mac%22&expanded=true) |
-| **Linux** (64-bit, AppImage) | [Universal-Converter-5.3-x86_64.AppImage](https://github.com/christzouv/universal-converter/releases/download/linux-v5.3/Universal-Converter-5.3-x86_64.AppImage) | [Linux releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Linux%22&expanded=true) |
+| **Windows** 10 and 11 (64-bit) | [Universal-Converter-Setup-5.4.exe](https://github.com/christzouv/universal-converter/releases/download/v5.4/Universal-Converter-Setup-5.4.exe) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J) | [Windows releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Windows%22&expanded=true) |
+| **Mac** (Apple silicon: M1 or newer, macOS 12 or later) | [Universal-Converter-5.4-mac-arm64.dmg](https://github.com/christzouv/universal-converter/releases/download/mac-v5.4/Universal-Converter-5.4-mac-arm64.dmg) | [Mac releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Mac%22&expanded=true) |
+| **Linux** (64-bit, AppImage) | [Universal-Converter-5.4-x86_64.AppImage](https://github.com/christzouv/universal-converter/releases/download/linux-v5.4/Universal-Converter-5.4-x86_64.AppImage) | [Linux releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Linux%22&expanded=true) |
 | **Android** 10 or newer | [Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter) | [Android releases up to 4.8](https://github.com/christzouv/universal-converter/releases?q=%22for+Android%22&expanded=true) |
 
 The website links a virus scan of every download.
 
-**Windows:** run `Universal-Converter-Setup-5.3.exe`. The installer isn't code-signed yet, so Windows may show a SmartScreen
+**Windows:** run `Universal-Converter-Setup-5.4.exe`. The installer isn't code-signed yet, so Windows may show a SmartScreen
 warning: choose "More info", then "Run anyway". The Microsoft Store version installs without the warning and updates through the Store.
 If Windows' Smart App Control blocks the app or its video part, use the Microsoft Store version: Windows trusts it.
 
 **Mac:** open the `.dmg` and drag Universal Converter into Applications. The app isn't signed by Apple, so the first time
 macOS blocks it: open System Settings > Privacy & Security and click "Open Anyway".
 
-**Linux:** allow the AppImage to run as a program (Properties > Permissions, or `chmod +x Universal-Converter-5.3-x86_64.AppImage`)
+**Linux:** allow the AppImage to run as a program (Properties > Permissions, or `chmod +x Universal-Converter-5.4-x86_64.AppImage`)
 and open it. Nothing to install; updates replace the file where it is.
 
-**Android:** install it from [Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter), which keeps it up to date. All 50 languages are built in.
+**Android:** install it from [Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter), which keeps it up to date. All 55 languages are built in.
 
 Installed Windows, Mac and Linux copies check this page each time they start and offer new versions; Google Play keeps the Android app up to date. If something stops working after an update, the desktop apps offer to go back to the version you had before (also in Updates); every earlier version stays on the releases pages.
 

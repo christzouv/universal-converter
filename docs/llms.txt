@@ -8,8 +8,10 @@ Universal Converter is a free-to-use desktop and mobile app by Christos Tzouvara
 - Documents & PDF: Convert between PDF, Word, ODT, RTF, TXT, Markdown, HTML, EPUB, PowerPoint and Excel. Turn pages into images and combine several files into one PDF. Fonts, sizes and colours are kept. Make PDFs smaller, to the size you choose. Scans and filled-in forms become editable text and tables, laid out like the page. Tables, also without lines like on bank statements, come into Word as real tables, and old Word (.doc) and PowerPoint (.ppt) files open. Split, rotate and reorder PDF pages, make scans searchable, and add or remove a PDF's password. Cover names, numbers and other personal details in a PDF with black boxes: what is under them is removed for good.
 - Images: Convert between JPG, PNG, WEBP, AVIF, TIFF, BMP, GIF and ICO. Resize by pixels, percent or file size, combine pictures into a PDF or Word file, and read the text in pictures (OCR). PDFs can be added too: every page becomes a picture. HEIC photos from iPhones and other phones open too (Windows, Mac and Android). Layered PSD files open too. Raw photos from cameras (CR2, NEF, ARW, DNG and more) open too. Photos keep their date taken and camera; Remove location leaves out where they were taken.
 - Video: Convert videos between MP4, MKV, WebM, MOV and AVI and compress them to the quality or file size you choose, with AV1, H.265, H.264 or VP9. Convert sound files between MP3, M4A, AAC, FLAC, WAV, AIFF, OGG, Opus, AC-3, MP2, WavPack, MKA and CAF, or take the sound out of a video. Choose the bitrate, sample rate and channels, make the sound louder or quieter, and give many files the same loudness. Trim, crop, rotate and resize, make GIFs, save frames as pictures, and join several videos or sound files into one. On Android: videos as MP4, MKV, WebM, MOV or GIF - trimmed, cropped, rotated, resized or saved as frames - and sound as MP3, M4A, AAC, OGG, Opus, FLAC, WAV, AIFF or MKA.
-- Excel: Pull tables out of PDFs, scans and photos into Excel or CSV: bank statements, invoices, price lists. Reads Greek, English, Spanish and more than 30 other languages.
+- Excel: Pull tables out of PDFs, scans and photos into Excel or CSV: bank statements, invoices, price lists. Reads 50 languages, from English, Greek and Spanish to Arabic, Hindi and Chinese.
 - Sign: Sign PDFs and fill in forms. Type your name in a handwriting style, draw your signature or use a photo of it. Each PDF opens with the signature lines the app found marked: click or tap them, or wherever the signature, initials, date, text or ticks go. Sign many files at once; the originals stay untouched.
+- Contacts files (VCF) from phones and email programs: make an Excel sheet, a Word table or a text file of them, with every phone number exactly as it is.
+- Text recognition in 50 languages, and PDFs in all of their alphabets: from Greek and Russian to Arabic, Hebrew, Hindi, Thai, Chinese, Japanese and Korean.
 - Remove background: the subject of a picture stays, the rest becomes see-through or white.
 - Raw photos from cameras (CR2, NEF, ARW, DNG and more) convert to JPG, PNG, PDF, Word, Excel or a video, with the same options as any other picture.
 - Document scanner on Android: the camera finds the page, straightens it and cleans it up; made into a PDF, a scan stays exactly as it was and its text is searchable.
@@ -30,7 +32,7 @@ Universal Converter is a free-to-use desktop and mobile app by Christos Tzouvara
 - Tells you about new versions; on Windows, Mac and Linux it can install them for you, digitally verified.
 - Light and dark look, to match your device.
 
-Interface languages (50 languages): English, Greek, Spanish, Italian, German, French, Portuguese (Portugal and Brazil), Polish, Russian, Arabic, Hebrew, Chinese (Simplified and Traditional), Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai and Urdu.
+Interface languages (55 languages): English, Greek, Spanish, Italian, German, French, Portuguese (Portugal and Brazil), Polish, Russian, Arabic, Hebrew, Chinese (Simplified and Traditional), Japanese, Korean, Tamil, Afrikaans, Yoruba, Hausa, Hindi, Indonesian, Turkish, Vietnamese, Swedish, Dutch, Danish, Ukrainian, Czech, Romanian, Bulgarian, Norwegian, Malay, Filipino, Swahili, Hungarian, Finnish, Slovak, Slovenian, Catalan, Croatian, Lithuanian, Latvian, Estonian, Serbian, Macedonian, Marathi, Persian, Thai, Urdu, Bosnian, Albanian, Bengali, Telugu and Punjabi.
 
 ## Download
 - [Website with downloads for Windows, Mac, Linux and Android](https://getuniversalconverter.com/)
@@ -57,6 +59,7 @@ Interface languages (50 languages): English, Greek, Spanish, Italian, German, Fr
 - [Convert PSD to JPG or PNG](https://getuniversalconverter.com/psd-to-jpg.html): Open layered PSD files and save them as JPG, PNG, WEBP or PDF, for free and offline.
 - [Convert raw photos to JPG](https://getuniversalconverter.com/raw-to-jpg.html): Turn raw photos from a camera (CR2, CR3, NEF, ARW, RAF, ORF, RW2, DNG) into JPG or PNG, for free and offline.
 - [Convert MHT to PDF](https://getuniversalconverter.com/mht-to-pdf.html): Turn web pages saved as MHT or MHTML into PDF, Word or EPUB, for free and offline.
+- [Convert VCF contacts to Excel](https://getuniversalconverter.com/vcf-to-excel.html): Turn contacts files (VCF) from your iPhone, Android phone or email program into Excel, Word or text, for free and offline.
 - [Convert PowerPoint to PDF](https://getuniversalconverter.com/powerpoint-to-pdf.html): Turn PPTX and PPT presentations into PDF, for free and offline.
 - [Convert Excel to PDF](https://getuniversalconverter.com/excel-to-pdf.html): Turn Excel spreadsheets into PDF to share or print them, offline and free.
 - [Convert PNG to JPG](https://getuniversalconverter.com/png-to-jpg.html): Change PNG pictures into smaller JPG files, offline and for free.
@@ -143,3 +146,8 @@ Interface languages (50 languages): English, Greek, Spanish, Italian, German, Fr
 - मराठी: https://getuniversalconverter.com/mr/
 - Македонски: https://getuniversalconverter.com/mk/
 - Latviešu: https://getuniversalconverter.com/lv/
+- Bosanski: https://getuniversalconverter.com/bs/
+- Shqip: https://getuniversalconverter.com/sq/
+- বাংলা: https://getuniversalconverter.com/bn/
+- తెలుగు: https://getuniversalconverter.com/te/
+- ਪੰਜਾਬੀ: https://getuniversalconverter.com/pa/

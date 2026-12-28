@@ -74,6 +74,14 @@
     "android"
    ],
    "sign": "ValueError: Can't open ."
+  },
+  {
+   "version": "5.4",
+   "issue": 45,
+   "platforms": [
+    "android"
+   ],
+   "sign": "from .vcf"
   }
  ]
 }
