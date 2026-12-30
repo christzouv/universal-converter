@@ -82,6 +82,14 @@
     "android"
    ],
    "sign": "from .vcf"
+  },
+  {
+   "version": "5.6",
+   "issue": 47,
+   "platforms": [
+    "android"
+   ],
+   "sign": "ZeroDivisionError: division by zero | at numbers.py"
   }
  ]
 }
