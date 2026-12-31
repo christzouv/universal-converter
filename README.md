@@ -10,7 +10,7 @@ your files never leave your device. A free-to-use software tool for Windows, Mac
 | Platform | Download | Older versions |
 |---|---|---|
 | **Windows** 10 and 11 (64-bit) | [Universal-Converter-Setup-5.6.exe](https://github.com/christzouv/universal-converter/releases/download/v5.6/Universal-Converter-Setup-5.6.exe) · [Microsoft Store](https://apps.microsoft.com/detail/9MZPJBDX706J) | [Windows releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Windows%22&expanded=true) |
-| **Mac** (Apple silicon: M1 or newer, macOS 12 or later; 5.6 for Mac follows) | [Universal-Converter-5.5-mac-arm64.dmg](https://github.com/christzouv/universal-converter/releases/download/mac-v5.5/Universal-Converter-5.5-mac-arm64.dmg) | [Mac releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Mac%22&expanded=true) |
+| **Mac** (Apple silicon: M1 or newer, macOS 12 or later) | [Universal-Converter-5.6-mac-arm64.dmg](https://github.com/christzouv/universal-converter/releases/download/mac-v5.6/Universal-Converter-5.6-mac-arm64.dmg) | [Mac releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Mac%22&expanded=true) |
 | **Linux** (64-bit, AppImage) | [Universal-Converter-5.6-x86_64.AppImage](https://github.com/christzouv/universal-converter/releases/download/linux-v5.6/Universal-Converter-5.6-x86_64.AppImage) | [Linux releases](https://github.com/christzouv/universal-converter/releases?q=%22for+Linux%22&expanded=true) |
 | **Android** 10 or newer | [Google Play](https://play.google.com/store/apps/details?id=com.christostzouvaras.universalconverter) | [Android releases up to 4.8](https://github.com/christzouv/universal-converter/releases?q=%22for+Android%22&expanded=true) |
 
